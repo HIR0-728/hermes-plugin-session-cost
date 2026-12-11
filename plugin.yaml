@@ -1,0 +1,7 @@
+name: session-cost
+version: 0.1.0
+manifest_version: 2
+description: 新UIのサイドバーに、セッションごとの金額・エージェントごとの合計・全体の合計を表示（読み取り専用）
+author: hir0
+license: MIT
+tags: [desktop, usage, cost, sidebar]
